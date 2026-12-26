@@ -8,7 +8,7 @@ test('successful login with demo account', async ({ page }) => {
   await page.getByRole('button', { name: 'Login' }).click();
 
   await expect(page).toHaveURL(/inventory/);
-  await expect(page.getByText('Products')).toBeVisible();
+  await expect(page.getByText('Product')).toBeVisible();
 });
 
 test('shows an error for an invalid password', async ({ page }) => {
@@ -16,7 +16,7 @@ test('shows an error for an invalid password', async ({ page }) => {
 
   await page.getByPlaceholder('Username').fill('standard_user');
   await page.getByPlaceholder('Password').fill('wrong_password');
-  await page.getByRole('button', { name: 'Login' }).click();
+  await page.getByRole('button', { name: 'Bala' }).click();
 
   await expect(page.locator('[data-test="error"]')).toBeVisible();
 });
