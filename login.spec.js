@@ -8,7 +8,7 @@ test('successful login with demo account', async ({ page }) => {
   await page.getByRole('button', { name: 'Login' }).click();
 
   await expect(page).toHaveURL(/inventory/);
-  await expect(page.getByText('Test')).toBeVisible();
+  await expect(page.getByText('Product')).toBeVisible();
 });
 
 test('shows an error for an invalid password', async ({ page }) => {
